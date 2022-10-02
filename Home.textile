@@ -9,8 +9,8 @@ Correct rolling physics - Slopes affect character speed, like in Sonic.
 Energy recovery slowed down by 4 times.
 Ice spikes and freeze cost only half the energy.
 Energy for hitting enemies increased.
-
-* While focus is active: 
+-----------------------------------
+While focus is active: 
 1. Time slows down by 30%.
 2. Attack up in the air throws you up.
 3. Сombo attack restores double jump.
