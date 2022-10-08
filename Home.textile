@@ -15,6 +15,7 @@ Energy recovery slowed down by 4 times.
 Ice spikes and freeze cost only half the energy.
 Energy for hitting enemies increased.
 Energy for successful block (25%).
+While attacking down, press the attack button again to greatly accelerate your fall.
 -----------------------------------
 While focus is active: 
 1. Time slows down by 30%.
