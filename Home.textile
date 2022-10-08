@@ -4,6 +4,11 @@ Character changes will be described here.
 * Carol:
 Disc cancel - If you hold the block after you start flying towards the disk, then you will keep momentum and fly further.
 Correct rolling physics - Slopes affect character speed, like in Sonic.
+Acceleration on the bike - Press down to accelerate on slopes like rolling
+
+* Lilac:
+Wings returned, but they need to be taken as Carol's bike.
+Wings damage you! But don't touch the shields and don't kill you (now you understand why she screams)
 
 * Neera:
 Energy recovery slowed down by 4 times.
