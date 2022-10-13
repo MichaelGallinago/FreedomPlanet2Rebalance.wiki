@@ -11,6 +11,12 @@ Crouch attack, normal attack and up attack can be holded.
 Wings returned, but they need to be taken as Carol's bike.
 Scream chance = 10%.
 
+* Milla:
+Cubes can be created up to three.
+Shooting can be holded.
+The shooting range depends on the number of cubes.
+To summon the shield, you need to hold attack and special.
+
 * Neera:
 Energy recovery slowed down by 4 times.
 Ice spikes and freeze cost only half the energy.
