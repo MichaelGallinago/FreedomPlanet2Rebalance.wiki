@@ -9,6 +9,7 @@ Crouch attack, normal attack and up attack can be holded.
 
 * Lilac:
 Wings returned, but they need to be taken as Carol's bike.
+You can change direction when using wings!
 Scream chance = 10%.
 
 * Milla:
@@ -22,16 +23,17 @@ Energy recovery slowed down by 4 times.
 Ice spikes and freeze cost only half the energy.
 Energy for hitting enemies increased.
 Energy for successful block (25%).
+Icicle shot is now triple!
+Сombo attack restores double jump.
 Focus can be activated with half energy.
 While attacking down, press the attack button again to greatly accelerate your fall.
 -----------------------------------
 While focus is active: 
-1. Time slows down by 30%.
-2. Attack up in the air throws you up.
-3. Сombo attack restores double jump.
-4. Energy for hitting enemies increased even more.
-5. Energy for collecting crystals is increased tenfold.
-6. Energy for successful block (50%).
+1. Attack up in the air throws you up.
+2. Energy for hitting enemies increased even more.
+3. Energy for collecting crystals is increased tenfold.
+4. Energy for successful block (50%).
+5. Block gives you a speed boost
   
 
 
