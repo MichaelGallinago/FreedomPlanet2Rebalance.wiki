@@ -15,7 +15,7 @@ Scream chance = 10%.
 * Milla:
 Cubes can be created up to three.
 Shooting can be holded.
-Button spam rate of fire reduced.
+Button spam shot speed reduced.
 The shooting range and speed depends on the number of cubes.
 To summon the shield, you need to hold attack and special.
 
