@@ -2,39 +2,40 @@ Welcome to the FreedomPlanet2Rebalance wiki!
 Character changes will be described here.
 
 * Carol:
-Disc cancel - If you hold the block after you start flying towards the disk, then you will keep momentum and fly further.
-Correct rolling physics - Slopes affect character speed, like in Sonic.
-Acceleration on the bike - Press down to accelerate on slopes like rolling
-Crouch attack, normal attack and up attack can be holded.
+1. Disc cancel - If you hold the block after you start flying towards the disk, then you will keep momentum and fly further.
+2. Correct rolling physics - Slopes affect character speed, like in Sonic.
+3. Acceleration on the bike - Press down to accelerate on slopes like rolling
+4. Up attack can be holded.
 
 * Lilac:
-Wings returned, but they need to be taken as Carol's bike.
-You can change direction when using wings!
-Scream chance = 10%.
+1. Wings returned, but they need to be taken as Carol's bike.
+2. You can change direction when using wings!
+3. Scream chance = 10%.
 
 * Milla:
-Cubes can be created up to three.
-Shooting can be holded.
-Button spam shot speed reduced.
-The shooting range and speed depends on the number of cubes.
-To summon the shield, you need to hold attack and special.
+1. Reduced damage.
+2. Cubes can be created up to three.
+3. Shooting and laser shield can be holded.
+4. Button spam shot speed reduced.
+5. The shooting range, speed and damage depends on the number of cubes.
 
 * Neera:
-Energy recovery slowed down by 4 times.
-Ice spikes and freeze cost only half the energy.
-Energy for hitting enemies increased.
-Energy for successful block (25%).
-Icicle shot is now triple!
-Сombo attack restores double jump.
-Focus can be activated with half energy.
-While attacking down, press the attack button again to greatly accelerate your fall.
+1. Energy recovery slowed down by 4 times.
+2. Ice spikes and freeze cost only half the energy.
+3. Energy for hitting enemies increased.
+4. Energy for successful block (25%).
+5. Icicle shot is now triple!
+6. Сombo attack restores double jump.
+7. Focus can be activated with half energy.
+8. While attacking down, if you have 25% energy, press the attack button again to greatly accelerate your fall.
+9. Attacking down at high speed increases damage and grants invincibility.
 -----------------------------------
 While focus is active: 
 1. Attack up in the air throws you up.
 2. Energy for hitting enemies increased even more.
 3. Energy for collecting crystals is increased tenfold.
 4. Energy for successful block (50%).
-5. Block gives you a speed boost
+5. Block gives you a speed boost.
   
 
 
